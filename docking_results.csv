@@ -1,0 +1,6 @@
+Compound_ID,Drug_Name,Glide_GScore,MMGBSA_dG_Bind
+COMP_01,Candidate_A,-8.45,-64.20
+COMP_02,Candidate_B,-7.90,-58.15
+COMP_03,Candidate_C,-7.65,-53.40
+COMP_04,Candidate_D,-6.80,-46.10
+COMP_05,Candidate_E,-6.20,-41.85
